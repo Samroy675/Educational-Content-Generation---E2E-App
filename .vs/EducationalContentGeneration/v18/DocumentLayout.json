@@ -1,0 +1,437 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Educational Content Generation\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4FCCE0AC-69A9-4674-8241-2C97FF562C12}|EducationalContentGeneration.UI\\EducationalContentGeneration.UI.csproj|d:\\educational content generation\\educationalcontentgeneration.ui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FCCE0AC-69A9-4674-8241-2C97FF562C12}|EducationalContentGeneration.UI\\EducationalContentGeneration.UI.csproj|solutionrelative:educationalcontentgeneration.ui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FCCE0AC-69A9-4674-8241-2C97FF562C12}|EducationalContentGeneration.UI\\EducationalContentGeneration.UI.csproj|d:\\educational content generation\\educationalcontentgeneration.ui\\components\\shared\\samroypanel.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FCCE0AC-69A9-4674-8241-2C97FF562C12}|EducationalContentGeneration.UI\\EducationalContentGeneration.UI.csproj|solutionrelative:educationalcontentgeneration.ui\\components\\shared\\samroypanel.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FCCE0AC-69A9-4674-8241-2C97FF562C12}|EducationalContentGeneration.UI\\EducationalContentGeneration.UI.csproj|d:\\educational content generation\\educationalcontentgeneration.ui\\components\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FCCE0AC-69A9-4674-8241-2C97FF562C12}|EducationalContentGeneration.UI\\EducationalContentGeneration.UI.csproj|solutionrelative:educationalcontentgeneration.ui\\components\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FCCE0AC-69A9-4674-8241-2C97FF562C12}|EducationalContentGeneration.UI\\EducationalContentGeneration.UI.csproj|d:\\educational content generation\\educationalcontentgeneration.ui\\educationalcontentgeneration.ui.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4FCCE0AC-69A9-4674-8241-2C97FF562C12}|EducationalContentGeneration.UI\\EducationalContentGeneration.UI.csproj|solutionrelative:educationalcontentgeneration.ui\\educationalcontentgeneration.ui.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FCCE0AC-69A9-4674-8241-2C97FF562C12}|EducationalContentGeneration.UI\\EducationalContentGeneration.UI.csproj|d:\\educational content generation\\educationalcontentgeneration.ui\\components\\pages\\mcqgenerator.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FCCE0AC-69A9-4674-8241-2C97FF562C12}|EducationalContentGeneration.UI\\EducationalContentGeneration.UI.csproj|solutionrelative:educationalcontentgeneration.ui\\components\\pages\\mcqgenerator.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FCCE0AC-69A9-4674-8241-2C97FF562C12}|EducationalContentGeneration.UI\\EducationalContentGeneration.UI.csproj|d:\\educational content generation\\educationalcontentgeneration.ui\\components\\shared\\mcqcard.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FCCE0AC-69A9-4674-8241-2C97FF562C12}|EducationalContentGeneration.UI\\EducationalContentGeneration.UI.csproj|solutionrelative:educationalcontentgeneration.ui\\components\\shared\\mcqcard.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FCCE0AC-69A9-4674-8241-2C97FF562C12}|EducationalContentGeneration.UI\\EducationalContentGeneration.UI.csproj|d:\\educational content generation\\educationalcontentgeneration.ui\\components\\pages\\shortanswer.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FCCE0AC-69A9-4674-8241-2C97FF562C12}|EducationalContentGeneration.UI\\EducationalContentGeneration.UI.csproj|solutionrelative:educationalcontentgeneration.ui\\components\\pages\\shortanswer.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FCCE0AC-69A9-4674-8241-2C97FF562C12}|EducationalContentGeneration.UI\\EducationalContentGeneration.UI.csproj|d:\\educational content generation\\educationalcontentgeneration.ui\\components\\pages\\evaluator.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FCCE0AC-69A9-4674-8241-2C97FF562C12}|EducationalContentGeneration.UI\\EducationalContentGeneration.UI.csproj|solutionrelative:educationalcontentgeneration.ui\\components\\pages\\evaluator.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FCCE0AC-69A9-4674-8241-2C97FF562C12}|EducationalContentGeneration.UI\\EducationalContentGeneration.UI.csproj|d:\\educational content generation\\educationalcontentgeneration.ui\\components\\pages\\longanswer.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FCCE0AC-69A9-4674-8241-2C97FF562C12}|EducationalContentGeneration.UI\\EducationalContentGeneration.UI.csproj|solutionrelative:educationalcontentgeneration.ui\\components\\pages\\longanswer.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FCCE0AC-69A9-4674-8241-2C97FF562C12}|EducationalContentGeneration.UI\\EducationalContentGeneration.UI.csproj|d:\\educational content generation\\educationalcontentgeneration.ui\\components\\pages\\questionpaper.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FCCE0AC-69A9-4674-8241-2C97FF562C12}|EducationalContentGeneration.UI\\EducationalContentGeneration.UI.csproj|solutionrelative:educationalcontentgeneration.ui\\components\\pages\\questionpaper.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FCCE0AC-69A9-4674-8241-2C97FF562C12}|EducationalContentGeneration.UI\\EducationalContentGeneration.UI.csproj|d:\\educational content generation\\educationalcontentgeneration.ui\\components\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FCCE0AC-69A9-4674-8241-2C97FF562C12}|EducationalContentGeneration.UI\\EducationalContentGeneration.UI.csproj|solutionrelative:educationalcontentgeneration.ui\\components\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FCCE0AC-69A9-4674-8241-2C97FF562C12}|EducationalContentGeneration.UI\\EducationalContentGeneration.UI.csproj|d:\\educational content generation\\educationalcontentgeneration.ui\\components\\shared\\topbar.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FCCE0AC-69A9-4674-8241-2C97FF562C12}|EducationalContentGeneration.UI\\EducationalContentGeneration.UI.csproj|solutionrelative:educationalcontentgeneration.ui\\components\\shared\\topbar.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FCCE0AC-69A9-4674-8241-2C97FF562C12}|EducationalContentGeneration.UI\\EducationalContentGeneration.UI.csproj|d:\\educational content generation\\educationalcontentgeneration.ui\\components\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FCCE0AC-69A9-4674-8241-2C97FF562C12}|EducationalContentGeneration.UI\\EducationalContentGeneration.UI.csproj|solutionrelative:educationalcontentgeneration.ui\\components\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FCCE0AC-69A9-4674-8241-2C97FF562C12}|EducationalContentGeneration.UI\\EducationalContentGeneration.UI.csproj|d:\\educational content generation\\educationalcontentgeneration.ui\\components\\routes.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4FCCE0AC-69A9-4674-8241-2C97FF562C12}|EducationalContentGeneration.UI\\EducationalContentGeneration.UI.csproj|solutionrelative:educationalcontentgeneration.ui\\components\\routes.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FCCE0AC-69A9-4674-8241-2C97FF562C12}|EducationalContentGeneration.UI\\EducationalContentGeneration.UI.csproj|d:\\educational content generation\\educationalcontentgeneration.ui\\models\\contentmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FCCE0AC-69A9-4674-8241-2C97FF562C12}|EducationalContentGeneration.UI\\EducationalContentGeneration.UI.csproj|solutionrelative:educationalcontentgeneration.ui\\models\\contentmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FCCE0AC-69A9-4674-8241-2C97FF562C12}|EducationalContentGeneration.UI\\EducationalContentGeneration.UI.csproj|d:\\educational content generation\\educationalcontentgeneration.ui\\models\\stringextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FCCE0AC-69A9-4674-8241-2C97FF562C12}|EducationalContentGeneration.UI\\EducationalContentGeneration.UI.csproj|solutionrelative:educationalcontentgeneration.ui\\models\\stringextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FCCE0AC-69A9-4674-8241-2C97FF562C12}|EducationalContentGeneration.UI\\EducationalContentGeneration.UI.csproj|d:\\educational content generation\\educationalcontentgeneration.ui\\services\\mockcontentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FCCE0AC-69A9-4674-8241-2C97FF562C12}|EducationalContentGeneration.UI\\EducationalContentGeneration.UI.csproj|solutionrelative:educationalcontentgeneration.ui\\services\\mockcontentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FCCE0AC-69A9-4674-8241-2C97FF562C12}|EducationalContentGeneration.UI\\EducationalContentGeneration.UI.csproj|d:\\educational content generation\\educationalcontentgeneration.ui\\wwwroot\\css\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{4FCCE0AC-69A9-4674-8241-2C97FF562C12}|EducationalContentGeneration.UI\\EducationalContentGeneration.UI.csproj|solutionrelative:educationalcontentgeneration.ui\\wwwroot\\css\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FCCE0AC-69A9-4674-8241-2C97FF562C12}|EducationalContentGeneration.UI\\EducationalContentGeneration.UI.csproj|d:\\educational content generation\\educationalcontentgeneration.ui\\wwwroot\\js\\edugen.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{4FCCE0AC-69A9-4674-8241-2C97FF562C12}|EducationalContentGeneration.UI\\EducationalContentGeneration.UI.csproj|solutionrelative:educationalcontentgeneration.ui\\wwwroot\\js\\edugen.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7D7B89C-CDE3-216A-684D-E7081E2C1F4F}|EducationalContentGeneration.API\\EducationalContentGeneration.API.csproj|d:\\educational content generation\\educationalcontentgeneration.api\\controllers\\contentgenerationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7D7B89C-CDE3-216A-684D-E7081E2C1F4F}|EducationalContentGeneration.API\\EducationalContentGeneration.API.csproj|solutionrelative:educationalcontentgeneration.api\\controllers\\contentgenerationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Educational Content Generation\\EducationalContentGeneration.UI\\Pages\\_Host.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EducationalContentGeneration.UI\\Pages\\_Host.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Educational Content Generation\\EducationalContentGeneration.UI\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EducationalContentGeneration.UI\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Educational Content Generation\\EducationalContentGeneration.UI\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EducationalContentGeneration.UI\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Educational Content Generation\\EducationalContentGeneration.UI\\Components\\Shared\\FlippiPanel.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EducationalContentGeneration.UI\\Components\\Shared\\FlippiPanel.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FCCE0AC-69A9-4674-8241-2C97FF562C12}|EducationalContentGeneration.UI\\EducationalContentGeneration.UI.csproj|d:\\educational content generation\\educationalcontentgeneration.ui\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4FCCE0AC-69A9-4674-8241-2C97FF562C12}|EducationalContentGeneration.UI\\EducationalContentGeneration.UI.csproj|solutionrelative:educationalcontentgeneration.ui\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "McqGenerator.razor",
+              "DocumentMoniker": "D:\\Educational Content Generation\\EducationalContentGeneration.UI\\Components\\Pages\\McqGenerator.razor",
+              "RelativeDocumentMoniker": "EducationalContentGeneration.UI\\Components\\Pages\\McqGenerator.razor",
+              "ToolTip": "D:\\Educational Content Generation\\EducationalContentGeneration.UI\\Components\\Pages\\McqGenerator.razor",
+              "RelativeToolTip": "EducationalContentGeneration.UI\\Components\\Pages\\McqGenerator.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-08T14:54:06.976Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "McqCard.razor",
+              "DocumentMoniker": "D:\\Educational Content Generation\\EducationalContentGeneration.UI\\Components\\Shared\\McqCard.razor",
+              "RelativeDocumentMoniker": "EducationalContentGeneration.UI\\Components\\Shared\\McqCard.razor",
+              "ToolTip": "D:\\Educational Content Generation\\EducationalContentGeneration.UI\\Components\\Shared\\McqCard.razor",
+              "RelativeToolTip": "EducationalContentGeneration.UI\\Components\\Shared\\McqCard.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-08T15:03:26.925Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainLayout.razor",
+              "DocumentMoniker": "D:\\Educational Content Generation\\EducationalContentGeneration.UI\\Components\\Layout\\MainLayout.razor",
+              "RelativeDocumentMoniker": "EducationalContentGeneration.UI\\Components\\Layout\\MainLayout.razor",
+              "ToolTip": "D:\\Educational Content Generation\\EducationalContentGeneration.UI\\Components\\Layout\\MainLayout.razor",
+              "RelativeToolTip": "EducationalContentGeneration.UI\\Components\\Layout\\MainLayout.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-08T15:08:40.741Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SamroyPanel.razor",
+              "DocumentMoniker": "D:\\Educational Content Generation\\EducationalContentGeneration.UI\\Components\\Shared\\SamroyPanel.razor",
+              "RelativeDocumentMoniker": "EducationalContentGeneration.UI\\Components\\Shared\\SamroyPanel.razor",
+              "ToolTip": "D:\\Educational Content Generation\\EducationalContentGeneration.UI\\Components\\Shared\\SamroyPanel.razor",
+              "RelativeToolTip": "EducationalContentGeneration.UI\\Components\\Shared\\SamroyPanel.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-08T17:12:53.449Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EducationalContentGeneration.UI.csproj",
+              "DocumentMoniker": "D:\\Educational Content Generation\\EducationalContentGeneration.UI\\EducationalContentGeneration.UI.csproj",
+              "RelativeDocumentMoniker": "EducationalContentGeneration.UI\\EducationalContentGeneration.UI.csproj",
+              "ToolTip": "D:\\Educational Content Generation\\EducationalContentGeneration.UI\\EducationalContentGeneration.UI.csproj",
+              "RelativeToolTip": "EducationalContentGeneration.UI\\EducationalContentGeneration.UI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-08T16:48:29.999Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Educational Content Generation\\EducationalContentGeneration.UI\\Program.cs",
+              "RelativeDocumentMoniker": "EducationalContentGeneration.UI\\Program.cs",
+              "ToolTip": "D:\\Educational Content Generation\\EducationalContentGeneration.UI\\Program.cs",
+              "RelativeToolTip": "EducationalContentGeneration.UI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T14:56:52.218Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ShortAnswer.razor",
+              "DocumentMoniker": "D:\\Educational Content Generation\\EducationalContentGeneration.UI\\Components\\Pages\\ShortAnswer.razor",
+              "RelativeDocumentMoniker": "EducationalContentGeneration.UI\\Components\\Pages\\ShortAnswer.razor",
+              "ToolTip": "D:\\Educational Content Generation\\EducationalContentGeneration.UI\\Components\\Pages\\ShortAnswer.razor",
+              "RelativeToolTip": "EducationalContentGeneration.UI\\Components\\Pages\\ShortAnswer.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-08T14:54:10.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Evaluator.razor",
+              "DocumentMoniker": "D:\\Educational Content Generation\\EducationalContentGeneration.UI\\Components\\Pages\\Evaluator.razor",
+              "RelativeDocumentMoniker": "EducationalContentGeneration.UI\\Components\\Pages\\Evaluator.razor",
+              "ToolTip": "D:\\Educational Content Generation\\EducationalContentGeneration.UI\\Components\\Pages\\Evaluator.razor",
+              "RelativeToolTip": "EducationalContentGeneration.UI\\Components\\Pages\\Evaluator.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-08T14:53:56.547Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LongAnswer.razor",
+              "DocumentMoniker": "D:\\Educational Content Generation\\EducationalContentGeneration.UI\\Components\\Pages\\LongAnswer.razor",
+              "RelativeDocumentMoniker": "EducationalContentGeneration.UI\\Components\\Pages\\LongAnswer.razor",
+              "ToolTip": "D:\\Educational Content Generation\\EducationalContentGeneration.UI\\Components\\Pages\\LongAnswer.razor",
+              "RelativeToolTip": "EducationalContentGeneration.UI\\Components\\Pages\\LongAnswer.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-08T14:54:04.829Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "QuestionPaper.razor",
+              "DocumentMoniker": "D:\\Educational Content Generation\\EducationalContentGeneration.UI\\Components\\Pages\\QuestionPaper.razor",
+              "RelativeDocumentMoniker": "EducationalContentGeneration.UI\\Components\\Pages\\QuestionPaper.razor",
+              "ToolTip": "D:\\Educational Content Generation\\EducationalContentGeneration.UI\\Components\\Pages\\QuestionPaper.razor",
+              "RelativeToolTip": "EducationalContentGeneration.UI\\Components\\Pages\\QuestionPaper.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-08T14:54:08.8Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "_Imports.razor",
+              "DocumentMoniker": "D:\\Educational Content Generation\\EducationalContentGeneration.UI\\Components\\_Imports.razor",
+              "RelativeDocumentMoniker": "EducationalContentGeneration.UI\\Components\\_Imports.razor",
+              "ToolTip": "D:\\Educational Content Generation\\EducationalContentGeneration.UI\\Components\\_Imports.razor",
+              "RelativeToolTip": "EducationalContentGeneration.UI\\Components\\_Imports.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-08T15:02:32.427Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TopBar.razor",
+              "DocumentMoniker": "D:\\Educational Content Generation\\EducationalContentGeneration.UI\\Components\\Shared\\TopBar.razor",
+              "RelativeDocumentMoniker": "EducationalContentGeneration.UI\\Components\\Shared\\TopBar.razor",
+              "ToolTip": "D:\\Educational Content Generation\\EducationalContentGeneration.UI\\Components\\Shared\\TopBar.razor",
+              "RelativeToolTip": "EducationalContentGeneration.UI\\Components\\Shared\\TopBar.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-08T15:03:33.865Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "App.razor",
+              "DocumentMoniker": "D:\\Educational Content Generation\\EducationalContentGeneration.UI\\Components\\App.razor",
+              "RelativeDocumentMoniker": "EducationalContentGeneration.UI\\Components\\App.razor",
+              "ToolTip": "D:\\Educational Content Generation\\EducationalContentGeneration.UI\\Components\\App.razor",
+              "RelativeToolTip": "EducationalContentGeneration.UI\\Components\\App.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-08T15:02:22.832Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Routes.razor",
+              "DocumentMoniker": "D:\\Educational Content Generation\\EducationalContentGeneration.UI\\Components\\Routes.razor",
+              "RelativeDocumentMoniker": "EducationalContentGeneration.UI\\Components\\Routes.razor",
+              "ToolTip": "D:\\Educational Content Generation\\EducationalContentGeneration.UI\\Components\\Routes.razor",
+              "RelativeToolTip": "EducationalContentGeneration.UI\\Components\\Routes.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-08T17:06:06.347Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ContentModels.cs",
+              "DocumentMoniker": "D:\\Educational Content Generation\\EducationalContentGeneration.UI\\Models\\ContentModels.cs",
+              "RelativeDocumentMoniker": "EducationalContentGeneration.UI\\Models\\ContentModels.cs",
+              "ToolTip": "D:\\Educational Content Generation\\EducationalContentGeneration.UI\\Models\\ContentModels.cs",
+              "RelativeToolTip": "EducationalContentGeneration.UI\\Models\\ContentModels.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T15:09:48.171Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "StringExtensions.cs",
+              "DocumentMoniker": "D:\\Educational Content Generation\\EducationalContentGeneration.UI\\Models\\StringExtensions.cs",
+              "RelativeDocumentMoniker": "EducationalContentGeneration.UI\\Models\\StringExtensions.cs",
+              "ToolTip": "D:\\Educational Content Generation\\EducationalContentGeneration.UI\\Models\\StringExtensions.cs",
+              "RelativeToolTip": "EducationalContentGeneration.UI\\Models\\StringExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T16:33:11.59Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "MockContentService.cs",
+              "DocumentMoniker": "D:\\Educational Content Generation\\EducationalContentGeneration.UI\\Services\\MockContentService.cs",
+              "RelativeDocumentMoniker": "EducationalContentGeneration.UI\\Services\\MockContentService.cs",
+              "ToolTip": "D:\\Educational Content Generation\\EducationalContentGeneration.UI\\Services\\MockContentService.cs",
+              "RelativeToolTip": "EducationalContentGeneration.UI\\Services\\MockContentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T15:10:17.986Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "app.css",
+              "DocumentMoniker": "D:\\Educational Content Generation\\EducationalContentGeneration.UI\\wwwroot\\css\\app.css",
+              "RelativeDocumentMoniker": "EducationalContentGeneration.UI\\wwwroot\\css\\app.css",
+              "ToolTip": "D:\\Educational Content Generation\\EducationalContentGeneration.UI\\wwwroot\\css\\app.css",
+              "RelativeToolTip": "EducationalContentGeneration.UI\\wwwroot\\css\\app.css",
+              "ViewState": "AgIAAKQBAAAAAAAAAAAAAAgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-03-08T15:10:49.767Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "edugen.js",
+              "DocumentMoniker": "D:\\Educational Content Generation\\EducationalContentGeneration.UI\\wwwroot\\js\\edugen.js",
+              "RelativeDocumentMoniker": "EducationalContentGeneration.UI\\wwwroot\\js\\edugen.js",
+              "ToolTip": "D:\\Educational Content Generation\\EducationalContentGeneration.UI\\wwwroot\\js\\edugen.js",
+              "RelativeToolTip": "EducationalContentGeneration.UI\\wwwroot\\js\\edugen.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-03-08T15:48:16.54Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Educational Content Generation\\EducationalContentGeneration.UI\\appsettings.json",
+              "RelativeDocumentMoniker": "EducationalContentGeneration.UI\\appsettings.json",
+              "ToolTip": "D:\\Educational Content Generation\\EducationalContentGeneration.UI\\appsettings.json",
+              "RelativeToolTip": "EducationalContentGeneration.UI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-08T15:12:30.766Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "index.html",
+              "DocumentMoniker": "D:\\Educational Content Generation\\EducationalContentGeneration.UI\\wwwroot\\index.html",
+              "RelativeDocumentMoniker": "EducationalContentGeneration.UI\\wwwroot\\index.html",
+              "ToolTip": "D:\\Educational Content Generation\\EducationalContentGeneration.UI\\wwwroot\\index.html",
+              "RelativeToolTip": "EducationalContentGeneration.UI\\wwwroot\\index.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-03-08T15:12:14.806Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "_Host.cshtml",
+              "DocumentMoniker": "D:\\Educational Content Generation\\EducationalContentGeneration.UI\\Pages\\_Host.cshtml",
+              "RelativeDocumentMoniker": "EducationalContentGeneration.UI\\Pages\\_Host.cshtml",
+              "ToolTip": "D:\\Educational Content Generation\\EducationalContentGeneration.UI\\Pages\\_Host.cshtml",
+              "RelativeToolTip": "EducationalContentGeneration.UI\\Pages\\_Host.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-08T15:50:59.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "FlippiPanel.razor",
+              "DocumentMoniker": "D:\\Educational Content Generation\\EducationalContentGeneration.UI\\Components\\Shared\\FlippiPanel.razor",
+              "RelativeDocumentMoniker": "EducationalContentGeneration.UI\\Components\\Shared\\FlippiPanel.razor",
+              "ToolTip": "D:\\Educational Content Generation\\EducationalContentGeneration.UI\\Components\\Shared\\FlippiPanel.razor",
+              "RelativeToolTip": "EducationalContentGeneration.UI\\Components\\Shared\\FlippiPanel.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-08T15:02:43.537Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\Educational Content Generation\\EducationalContentGeneration.UI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "EducationalContentGeneration.UI\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\Educational Content Generation\\EducationalContentGeneration.UI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "EducationalContentGeneration.UI\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-08T15:09:38.063Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ContentGenerationController.cs",
+              "DocumentMoniker": "D:\\Educational Content Generation\\EducationalContentGeneration.API\\Controllers\\ContentGenerationController.cs",
+              "RelativeDocumentMoniker": "EducationalContentGeneration.API\\Controllers\\ContentGenerationController.cs",
+              "ToolTip": "D:\\Educational Content Generation\\EducationalContentGeneration.API\\Controllers\\ContentGenerationController.cs",
+              "RelativeToolTip": "EducationalContentGeneration.API\\Controllers\\ContentGenerationController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T14:26:15.941Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+@using EducationalContentGeneration.UI.Models
+@using EducationalContentGeneration.UI.Services
+@rendermode InteractiveServer 
+@inject MockContentService ContentService
+@inject IJSRuntime JS
+
+<div class="samroy-panel @(IsOpen ? "open" : "")">
+    <div class="samroy-header">
+        <div class="samroy-title-area">
+            <div class="samroy-orb">🤖</div>
+            <div>
+                <div class="samroy-name">Samroy</div>
+                <div class="samroy-subtitle">Conversational Terminal · Prompt Controller</div>
+            </div>
+        </div>
+        <button class="samroy-close" @onclick="OnClose">✕</button>
+    </div>
+
+    <div class="samroy-messages" id="samroy-msgs">
+        @foreach (var msg in _messages)
+        {
+            <div class="msg @msg.Role">
+                <div class="msg-avatar @msg.Role">
+                    @(msg.Role == "assistant" ? "S" : "U")
+                </div>
+                <div class="msg-bubble">
+                    @if (msg.IsLoading)
+                    {
+                        <span class="typing-dots">
+                            <span></span><span></span><span></span>
+                        </span>
+                    }
+                    else
+                    {
+                        @((MarkupString)msg.Content.Replace("\n", "<br/>"))
+                    }
+                </div>
+            </div>
+        }
+    </div>
+
+    <div class="samroy-input-area">
+        @if (!string.IsNullOrEmpty(_hintText))
+        {
+            <div class="samroy-hint">💡 @_hintText</div>
+        }
+        <div class="samroy-input-row">
+            <textarea class="samroy-input"
+                      @bind="_inputText"
+                      @bind:event="oninput"
+                      @onkeydown="HandleKeyDown"
+                      placeholder="e.g. Generate 8 MCQs for Chemistry, Class 8, Medium difficulty"
+                      rows="1"></textarea>
+            <button class="samroy-send" @onclick="SendMessage" disabled="@_isLoading">
+                @(_isLoading ? "⏳" : "➤")
+            </button>
+        </div>
+    </div>
+</div>
+
+@code {
+    [Parameter] public bool IsOpen { get; set; }
+    [Parameter] public EventCallback OnClose { get; set; }
+
+    private List<ChatMessage> _messages = new();
+    private string _inputText = string.Empty;
+    private string _hintText = "[cite: 1] Chemistry 8 › Chemical Reactions › 8 FAQs › Medium";
+    private bool _isLoading = false;
+
+    protected override void OnInitialized()
+    {
+        _messages.Add(new ChatMessage { Role = "assistant", Content = "Hey! I'm Samroy 👋 Tell me what you need — MCQs, short answers, FAQs, a full question paper — just describe it naturally." });
+        _messages.Add(new ChatMessage { Role = "assistant", Content = "Try: <em>\"Generate 8 FAQs for Chemistry on Chemical Reactions, Class 8, Medium difficulty\"</em>" });
+    }
+
+    private async Task HandleKeyDown(KeyboardEventArgs e)
+    {
+        if (e.Key == "Enter" && !e.ShiftKey) await SendMessage();
+    }
+
+    private async Task SendMessage()
+    {
+        var text = _inputText.Trim();
+        if (string.IsNullOrEmpty(text) || _isLoading) return;
+
+        _messages.Add(new ChatMessage { Role = "user", Content = text });
+        _inputText = string.Empty;
+        UpdateHint(text);
+
+        var loadingMsg = new ChatMessage { Role = "assistant", IsLoading = true };
+        _messages.Add(loadingMsg);
+        _isLoading = true;
+        StateHasChanged();
+        await ScrollToBottom();
+
+        await Task.Delay(1000);
+        // TODO: Replace with → POST /api/prompt
+        var response = await ContentService.SendPromptAsync(text);
+
+        _messages.Remove(loadingMsg);
+        _messages.Add(new ChatMessage { Role = "assistant", Content = response });
+        _isLoading = false;
+        StateHasChanged();
+        await ScrollToBottom();
+    }
+
+    private void UpdateHint(string input)
+    {
+        var lower = input.ToLower();
+        if (lower.Contains("chemistry"))      _hintText = "[cite: 1] Chemistry › " + ExtractTopic(lower) + " › Prompt";
+        else if (lower.Contains("biology"))   _hintText = "[cite: 1] Biology › " + ExtractTopic(lower) + " › Prompt";
+        else if (lower.Contains("physics"))   _hintText = "[cite: 1] Physics › " + ExtractTopic(lower) + " › Prompt";
+        else _hintText = $"[cite: 1] {input[..Math.Min(45, input.Length)]}...";
+    }
+
+    private string ExtractTopic(string input)
+    {
+        if (input.Contains("chemical reaction")) return "Chemical Reactions";
+        if (input.Contains("photosynthesis"))    return "Photosynthesis";
+        if (input.Contains("atom"))              return "Atomic Structure";
+        return "General Topic";
+    }
+
+    private async Task ScrollToBottom()
+        => await JS.InvokeVoidAsync("edugen.scrollToBottom", "samroy-msgs");
+}

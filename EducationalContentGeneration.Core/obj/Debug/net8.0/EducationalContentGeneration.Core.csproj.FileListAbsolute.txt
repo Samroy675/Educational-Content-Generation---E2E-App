@@ -1,0 +1,12 @@
+D:\Educational Content Generation\EducationalContentGeneration.Core\bin\Debug\net8.0\EducationalContentGeneration.Core.deps.json
+D:\Educational Content Generation\EducationalContentGeneration.Core\bin\Debug\net8.0\EducationalContentGeneration.Core.dll
+D:\Educational Content Generation\EducationalContentGeneration.Core\bin\Debug\net8.0\EducationalContentGeneration.Core.pdb
+D:\Educational Content Generation\EducationalContentGeneration.Core\obj\Debug\net8.0\EducationalContentGeneration.Core.csproj.AssemblyReference.cache
+D:\Educational Content Generation\EducationalContentGeneration.Core\obj\Debug\net8.0\EducationalContentGeneration.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\Educational Content Generation\EducationalContentGeneration.Core\obj\Debug\net8.0\EducationalContentGeneration.Core.AssemblyInfoInputs.cache
+D:\Educational Content Generation\EducationalContentGeneration.Core\obj\Debug\net8.0\EducationalContentGeneration.Core.AssemblyInfo.cs
+D:\Educational Content Generation\EducationalContentGeneration.Core\obj\Debug\net8.0\EducationalContentGeneration.Core.csproj.CoreCompileInputs.cache
+D:\Educational Content Generation\EducationalContentGeneration.Core\obj\Debug\net8.0\EducationalContentGeneration.Core.dll
+D:\Educational Content Generation\EducationalContentGeneration.Core\obj\Debug\net8.0\refint\EducationalContentGeneration.Core.dll
+D:\Educational Content Generation\EducationalContentGeneration.Core\obj\Debug\net8.0\EducationalContentGeneration.Core.pdb
+D:\Educational Content Generation\EducationalContentGeneration.Core\obj\Debug\net8.0\ref\EducationalContentGeneration.Core.dll

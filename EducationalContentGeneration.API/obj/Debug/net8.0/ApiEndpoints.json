@@ -1,0 +1,34 @@
+[
+  {
+    "ContainingType": "EducationalContentGeneration.API.Controllers.ContentGenerationController",
+    "Method": "Generate",
+    "RelativePath": "api/content/generate",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "EducationalContentGeneration.Core.Models.ContentGenerationRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "EducationalContentGeneration.API.Controllers.ContentPromptGenerationController",
+    "Method": "Prompt",
+    "RelativePath": "api/content/prompt",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "EducationalContentGeneration.Core.Models.PromptRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

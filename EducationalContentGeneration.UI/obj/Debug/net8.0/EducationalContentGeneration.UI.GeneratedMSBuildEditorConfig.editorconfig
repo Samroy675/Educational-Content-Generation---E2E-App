@@ -1,0 +1,71 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetFrameworkIdentifier = .NETCoreApp
+build_property.TargetFrameworkVersion = v8.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = EducationalContentGeneration.UI
+build_property.RootNamespace = EducationalContentGeneration.UI
+build_property.ProjectDir = D:\Educational Content Generation\EducationalContentGeneration.UI\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = D:\Educational Content Generation\EducationalContentGeneration.UI
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 8.0
+build_property.EnableCodeStyleSeverity = 
+
+[D:/Educational Content Generation/EducationalContentGeneration.UI/Components/App.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xBcHAucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Educational Content Generation/EducationalContentGeneration.UI/Components/Layout/MainLayout.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xMYXlvdXRcTWFpbkxheW91dC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Educational Content Generation/EducationalContentGeneration.UI/Components/Pages/Evaluator.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xFdmFsdWF0b3IucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Educational Content Generation/EducationalContentGeneration.UI/Components/Pages/LongAnswer.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xMb25nQW5zd2VyLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Educational Content Generation/EducationalContentGeneration.UI/Components/Pages/McqGenerator.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xNY3FHZW5lcmF0b3IucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Educational Content Generation/EducationalContentGeneration.UI/Components/Pages/QuestionPaper.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xRdWVzdGlvblBhcGVyLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Educational Content Generation/EducationalContentGeneration.UI/Components/Pages/ShortAnswer.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xTaG9ydEFuc3dlci5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Educational Content Generation/EducationalContentGeneration.UI/Components/Routes.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xSb3V0ZXMucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Educational Content Generation/EducationalContentGeneration.UI/Components/Shared/McqCard.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xTaGFyZWRcTWNxQ2FyZC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Educational Content Generation/EducationalContentGeneration.UI/Components/Shared/SamroyPanel.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xTaGFyZWRcU2Ftcm95UGFuZWwucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Educational Content Generation/EducationalContentGeneration.UI/Components/Shared/TopBar.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xTaGFyZWRcVG9wQmFyLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Educational Content Generation/EducationalContentGeneration.UI/Components/_Imports.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xfSW1wb3J0cy5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
